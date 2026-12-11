@@ -1,6 +1,6 @@
 # ktc-application
 
-Application distributions for **Kotlin Toolchain 0.14.1**: separate runtime JARs,
+Application distributions for **Kotlin Toolchain 0.15.0**: separate runtime JARs,
 Unix and Windows start scripts, and reproducible tar/zip archives.
 
 This plugin uses the public `module.jar` and `module.runtimeClasspath` APIs. It does
@@ -8,10 +8,10 @@ not invoke Gradle, unpack an executable JAR, or bundle a second build system.
 
 ## Install
 
-With the [ktc-plugins](https://github.com/Heapy/ktc-plugins) release launchers in your project:
+Use [ktc-plugins](https://github.com/Heapy/ktc-plugins) 0.4.0 or later to install the plugin.
 
 ```sh
-./ktc-plugins add Heapy/ktc-application --tag v0.2.0 --mode downloaded --enable-in app
+./ktc-plugins add Heapy/ktc-application --tag v0.2.2 --mode downloaded --enable-in app
 ```
 
 Commit the launchers, `ktc-plugins.yaml`, `ktc-plugins.lock.yaml`, project/module
@@ -122,7 +122,7 @@ classpath application; no Spring Boot launcher is involved.
 
 The plugin targets JVM 17 and pins Kotlin 2.4.21 and Commons Compress 1.28.0.
 Consumer compiler and JVM release settings remain independent. Plugin integration
-is verified against Kotlin Toolchain 0.14.1; revalidate when upgrading the Toolchain.
+is verified against Kotlin Toolchain 0.15.0; revalidate when upgrading the Toolchain.
 
 ## Develop and verify
 
